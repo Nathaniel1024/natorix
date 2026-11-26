@@ -1,0 +1,66 @@
+Build **Natorix**, a fast, offline-first, and deeply customizable mobile HTTP & GraphQL API client (a mobile alternative to Postman) built with Flutter (Dart) and Material 3. Follow all architectural, database, UI, mascot, and network conventions defined in `AGENTS.md` and `.agents/skills/`.
+
+### 1. Project Folder Structure
+Scaffold the project using this exact feature-first layout:
+```text
+lib/
+├── core/
+│   ├── database/
+│   │   ├── app_database.dart
+│   │   ├── tables/
+│   │   │   ├── collections_table.dart
+│   │   │   ├── api_requests_table.dart
+│   │   │   ├── environments_table.dart
+│   │   │   ├── custom_presets_table.dart
+│   │   │   └── request_history_table.dart
+│   │   └── daos/
+│   │       ├── collections_dao.dart
+│   │       └── history_dao.dart
+│   ├── network/
+│   │   ├── dio_client.dart
+│   │   ├── latency_interceptor.dart
+│   │   └── curl_converter.dart
+│   ├── theme/
+│   │   ├── natorix_colors.dart
+│   │   └── theme_provider.dart
+│   ├── utils/
+│   │   ├── env_interpolator.dart
+│   │   └── json_formatter.dart
+│   └── widgets/
+│       ├── natorix_mascot.dart
+│       └── key_value_editor.dart
+├── features/
+│   ├── workspace/
+│   │   ├── providers/
+│   │   │   └── active_tabs_provider.dart
+│   │   └── screens/
+│   │       └── workspace_screen.dart
+│   ├── collections/
+│   │   ├── services/
+│   │   │   └── template_seeder.dart
+│   │   └── widgets/
+│   │       ├── collections_drawer.dart
+│   │       └── template_catalog_sheet.dart
+│   ├── request_builder/
+│   │   ├── providers/
+│   │   │   └── request_editor_provider.dart
+│   │   └── widgets/
+│   │       ├── url_method_bar.dart
+│   │       ├── params_headers_tab.dart
+│   │       ├── auth_tab.dart
+│   │       ├── body_editor_tab.dart
+│   │       └── keyboard_accessory_bar.dart
+│   ├── response_inspector/
+│   │   └── widgets/
+│   │       ├── response_viewer.dart
+│   │       └── syntax_code_view.dart
+│   ├── environments/
+│   │   └── screens/
+│   │       └── environments_screen.dart
+│   ├── history/
+│   │   └── screens/
+│   │       └── history_screen.dart
+│   └── settings/
+│       └── screens/
+│           └── settings_screen.dart
+└── main.dart

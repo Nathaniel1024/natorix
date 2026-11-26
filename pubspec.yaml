@@ -1,0 +1,35 @@
+name: natorix
+description: "Natorix - offline-first mobile HTTP and GraphQL API client."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  dio: ^5.9.0
+  drift: ^2.29.0
+  sqlite3_flutter_libs: ^0.6.0+eol
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  shared_preferences: ^2.5.3
+  file_picker: ^13.4.1
+  intl: ^0.20.2
+  package_info_plus: ^10.2.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.29.0
+  build_runner: ^2.10.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
